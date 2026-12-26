@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - ProfExpert</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #3A0CA3;">
+  <div class="container">
+<a class="navbar-brand d-flex align-items-center" href="index.html">
+  <img src="IMAGE PROF - Copie/logo.png" alt="Logo ProfExpert" width="200" height="40" 
+  class="me-2 rounded-circle">
+  ProfExpert
+</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Nos professeurs</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="professeur.html">Tous les professeurs</a></li>
+            <li><a class="dropdown-item" href="professeur.html">Sciences</a></li>
+            <li><a class="dropdown-item" href="professeur.html">Langues</a></li>
+            <li><a class="dropdown-item" href="professeur.html">Technologie</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="tarifs.html">Tarifs</a></li>
+        <li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn text-white ms-2" style="background-color: #4CC9F0;"
+       data-bs-toggle="modal" data-bs-target="#modalConnexion">Connexion</button>
+    </div>
+  </div>
+</nav>
+<div class="container mt-3">
+  <div class="alert alert-info alert-dismissible fade show">
+    <strong>Promotion :</strong> -20% sur le Pack 10h cette semaine.
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+  </div>
+</div>
+
+<div class="container my-4">
+  <img src="IMAGE PROF - Copie/banniere-1.jpg" class="img-fluid w-100 rounded"
+   alt="Bannière ProfExpert">
+  <h1 class="mt-3" style="color: #3A0CA3;">Le bon professeur pour chaque élève.</h1>
+  <p>ProfExpert met en relation élèves et professeurs pour des cours particuliers 
+    en ligne ou à domicile.</p>
+  <a href="professeur.html" class="btn text-white" style="background-color: #3A0CA3;">
+    Voir les professeurs</a>
+</div>
+
+<div class="container my-5">
+  <h2 style="color: #3A0CA3;">Nos professeurs à la une</h2>
+  <div class="row g-3 mt-2">
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="IMAGE PROF - Copie/produit-1.jpg" class="card-img-top" alt="M. Hassan">
+        <div class="card-body">
+          <span class="badge" style="background-color: #4CC9F0;">Sciences</span>
+          <h5 class="mt-2">M. Hassan - Maths</h5>
+          <p>Collège, lycée, Bac SM</p>
+          <p><strong>150 DH/h</strong></p>
+          <a href="detail-1.html" class="btn text-white" style="background-color: #3A0CA3;">
+            Voir le détail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="IMAGE PROF - Copie/produit-2.jpg" class="card-img-top" alt="Mme Sara">
+        <div class="card-body">
+          <span class="badge" style="background-color: #4CC9F0;">Sciences</span>
+          <h5 class="mt-2">Mme Sara - Physique</h5>
+          <p>Lycée, Bac PC</p>
+          <p><strong>150 DH/h</strong></p>
+          <a href="detail-2.html" class="btn text-white" style="background-color: #3A0CA3;">
+            Voir le détail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="IMAGE PROF - Copie/produit-3.jpg" class="card-img-top" alt="Mme Fatima">
+        <div class="card-body">
+          <span class="badge" style="background-color: #4CC9F0;">Langues</span>
+          <h5 class="mt-2">Mme Fatima - Français</h5>
+          <p>Primaire au lycée</p>
+          <p><strong>120 DH/h</strong></p>
+          <a href="detail-3.html" class="btn text-white" style="background-color: #3A0CA3;">
+            Voir le détail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="IMAGE PROF - Copie/produit-4.jpg" class="card-img-top" alt="M. John">
+        <div class="card-body">
+          <span class="badge" style="background-color: #4CC9F0;">Langues</span>
+          <h5 class="mt-2">M. John - Anglais</h5>
+          <p>Conversation, TOEFL</p>
+          <p><strong>180 DH/h</strong></p>
+          <a href="detail-4.html" class="btn text-white"
+          style="background-color: #3A0CA3;">Voir le détail</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container my-4">
+  <h2 style="color: #3A0CA3;">Témoignages</h2>
+  <div class="row g-4 mt-2">
+    <div class="col-md-6">
+      <div class="card"><div class="card-body"><p>"J'ai eu 17 en maths grâce
+         à M. Hassan."</p><small>- Yasmine, Bac SM</small></div></div>
+    </div>
+    <div class="col-md-6">
+      <div class="card"><div class="card-body"><p>"Mme Sara explique très bien 
+        la physique."</p><small>- Omar, Bac PC</small></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="container my-5">
+  <h2 style="color: #3A0CA3;">Notre Équipe</h2>
+  <p>L'équipe qui gère ProfExpert au quotidien.</p>
+  <div class="row g-3 mt-2">
+
+    <div class="col-md-3">
+      <div class="card text-center h-100">
+        <img src="IMAGE PROF - Copie/equipe-1.jpg" class="card-img-top" alt="Membre équipe 1">
+        <div class="card-body">
+          <h5>M.Nabil mdaddi</h5>
+          <p>Fondateur / Directeur</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card text-center h-100">
+        <img src="IMAGE PROF - Copie/equipe-2.jpg" class="card-img-top" alt="Membre équipe 2">
+        <div class="card-body">
+          <h5>Madam Sara sfrioui</h5>
+          <p>Responsable Professeurs</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card text-center h-100">
+        <img src="IMAGE PROF - Copie/equipe-3.jpg" class="card-img-top" alt="Membre équipe 3">
+        <div class="card-body">
+          <h5>M.Hamza lmghari</h5>
+          <p>Responsable Support</p>
+        </div>
+      </div>
+    </div>
+
+<div class="col-md-3">
+      <div class="card text-center h-100">
+        <img src="IMAGE PROF - Copie/equipe-4.jpg" class="card-img-top" alt="Membre équipe 4">
+        <div class="card-body">
+          <h5>Madam Leila Alaoui</h5>
+          <p>Surveillant</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<footer class="text-white py-4 mt-4" style="background-color: #3A0CA3;">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4"><h5>ProfExpert</h5><p>Le bon professeur pour chaque élève.</p></div>
+      <div class="col-md-4"><h5>Liens</h5><p><a class="text-white" 
+        href="professeur.html">Nos professeurs</a><br><a class="text-white" 
+        href="tarifs.html">Tarifs</a>
+        <br><a class="text-white" href="contact.html">Contact</a></p></div>
+      <div class="col-md-4"><h5>Contact</h5><p>Casablanca<br>contact@profexpert.ma</p></div>
+    </div>
+  </div>
+</footer>
+
+
+<div class="modal fade" id="modalConnexion" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Connexion</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <form class="needs-validation" novalidate>
+          <label class="form-label">E-mail</label>
+          <input type="email" class="form-control mb-3" required>
+          <div class="invalid-feedback">Veuillez saisir une adresse e-mail valide</div>
+          <label class="form-label">Mot de passe</label>
+          <input type="password" class="form-control mb-3" required minlength="8">
+          <div class="invalid-feedback">Le mot de passe doit contenir au moins 8 caractères</div>
+          <button type="submit" class="btn text-white w-100"
+           style="background-color: #3A0CA3;">
+            Se connecter</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
